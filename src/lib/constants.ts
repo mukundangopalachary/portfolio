@@ -19,7 +19,7 @@ export const SOCIAL = {
     url: 'https://codeforces.com/profile/mukundangopalachary',
     label: 'Codeforces',
   },
-  fiverr: { url: '#placeholder', label: 'Fiverr' },
+  fiverr: { url: 'https://www.fiverr.com/users/mukundan_04/', label: 'Fiverr' },
   gumroad: { url: '#placeholder', label: 'Gumroad' },
   topmate: { url: '#placeholder', label: 'Topmate' },
 } as const;
